@@ -1,2 +1,20 @@
-# lab-quick-notes
-k8s dev — cli tools. ship early, ship often.
+# quick-notes
+
+personal workspace for chat bots.
+
+## stack
+
+`docker`, `postgres`
+
+## layout
+
+- `scripts/` — drafts
+- `tools/` — helpers
+
+## todo
+
+- [x] add docs
+- [ ] refactor
+- [ ] polish readme
+- [ ] first release
+
